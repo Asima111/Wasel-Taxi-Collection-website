@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasel Taxi Collection</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/Contact.css">
+</head>
+
+<body>
+    <div class="top">
+        <a href="#"><samp>+966 59 261 3045</samp></a>
+        <a href="Waseltaxicollection@gmail.com" style="margin-left: 100px;">Waseltaxicollection@gmail.com</a>
+        <a href="#">Madina Munawra, Saudi Arabia</a>
+        <a href="#">Mon-Sat 7:00AM - 6:00PM</a>
+    </div>
+
+
+    <div id="nav">
+        <header>
+            <a href="#" class="logo"><img src="images/wasel-logo.png" alt="Logo"></a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="Locations.html">Locations</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                    <li id="btn"><a href="#">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+
+
+   <div class="relative">
+        <img src="images/bg3.jpg" alt="">
+        <div class="absolute">
+            <h1>Contact</h1>
+            <p>Harmain Taxi > Contact</p>
+        </div>
+    </div>
+
+
+
+
+   <div class="gallery">
+        <h2 class="title">How It <span> Works</span></h2>
+        <div class="steps">
+            <div class="step">
+                <img src="images/images (7).jpeg" alt="" class="icon">
+                <h3>Book A Cab</h3>
+                <p>Book a Cab from a variety of latest <br> vehicles and ride safely towards your <br> tour.</p>
+            </div>
+            <div class="step">
+                <img src="images/images.png" alt="" class="icon">
+                <h3>Give Details & Payment</h3>
+                <p>Choose through a payment method and <br> pay for your booking.</p>
+            </div>
+            <div class="step">
+                <img src="images/images (1).png" alt="" class="icon">
+                <h3>Go to the Destination</h3>
+                <p>Go to your destination safely with our <br> experienced drivers and enjoy your <br> journey.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="main">
+        <div id="map"></div>
+        <div class="form-container">
+            <div class="form-group">
+                <input type="text" placeholder="Name" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" placeholder="Mobile Number" required>
+            </div>
+            <div class="form-group">
+                <input type="text" placeholder="Pick-up Address" required>
+            </div>
+            <div class="form-group">
+                <input type="text" placeholder="Destination Address" required>
+            </div>
+            <div class="form-group">
+                <select required>
+                    <option value="" disabled selected>Vehicle Model</option>
+                    <option value="sedan">Sedan</option>
+                    <option value="suv">SUV</option>
+                    <option value="van">Van</option>
+                    <option value="luxury">Luxury</option>
+                </select>
+            </div>
+            <button type="submit">Request for Taxi</button>
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <footer class="footer">
+        <img src="images/wasel-logo.png" alt="" height="40px" width="80px">
+        <img src="images/Makkah.webp" alt="" id="img1">
+        <div class="footer-top">
+            <div class="footer-col contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Madina Munawra, Saudi Arabia</p>
+                <p><i class="fas fa-envelope"></i> HarmainTaxi@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +966592613045 (Toll Free)</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-google-plus-g"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col page-info">
+                <h4>Page Info</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Our Vehicle</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col quick-links">
+                <h4>Quick Link</h4>
+                <ul>
+                    <li><a href="#">Book A Cab</a></li>
+                    <li><a href="#">Let's Talk Now</a></li>
+                    <li><a href="#">Hajj & Umrah Locations</a></li>
+                    <li><a href="#">Get A Quote</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Harmain Taxi is one of the top cab service in Saudi Arabia. Which provide quality services to their
+                customers.
+                <img src="images/card-1-2.png" alt=""><img src="images/card-2-2.png" alt=""><img
+                    src="images/card-4-2.png" alt="">
+            </p>
+        </div>
+
+        <div class="footer-copy">
+            <p>Copyright Reserved by <a href="#">Harmain Taxi</a> 2024 | Designed and Developed by <a href="#">Gemini
+                    Digital</a></p>
+            <p id="copy1">Terms of use | Privacy Policy</p>
+        </div>
+
+    </footer>    
+
+
+
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="js/map.js"></script>
+
+</body>
+
+</html>

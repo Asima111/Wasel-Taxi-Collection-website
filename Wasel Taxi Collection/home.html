@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasel Taxi Collection</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background-image: url('images/bg3.jpg');
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top">
+        <a href="#"><samp>+966 59 261 3045</samp></a>
+        <a href="Waseltaxicollection@gmail.com" style="margin-left: 100px;">Waseltaxicollection@gmail.com</a>
+        <a href="#">Madina Munawra, Saudi Arabia</a>
+        <a href="#">Mon-Sat 7:00AM - 6:00PM</a>
+    </div>
+
+
+    <div id="nav">
+        <header>
+            <a href="#" class="logo"><img src="images/wasel-logo.png" alt="Logo"></a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="Locations.html">Locations</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                    <li id="btn"><a href="#">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+
+
+    <div class="slideshow-container">
+        <div class="mySlides fade">
+            <img src="images/bg1.jpg" alt="Slide 1" />
+        </div>
+        <div class="mySlides fade">
+            <img src="images/bg4.jpg" alt="Slide 2" />
+        </div>
+
+        <div class="text">
+            <h1>Let's Book <span>Hajj & Umrah <br>Taxi</span> Instantly</h1>
+            <p>Illustrious riding and tour services in <br> Saudi Arabia.</p>
+            <p><a href="#">View Collection</a></p>
+        </div>
+
+        <div class="form-container">
+            <h2>Book your <span>Taxi</span></h2>
+            <form action="#">
+                <input type="text" placeholder="Name" required>
+                <input type="tel" placeholder="Mobile Number" required>
+                <input type="text" placeholder="Pick-up Address" required>
+                <input type="text" placeholder="Destination Address" required>
+                <select required>
+                    <option value="">Vehicle Model</option>
+                    <option value="sedan">Sedan</option>
+                    <option value="suv">SUV</option>
+                    <option value="minivan">Minivan</option>
+                </select>
+                <button type="submit" class="btn">REQUEST FOR TAXI</button>
+            </form>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="d1">
+        <div class="d1d1">
+            <h1>Harmain <span>Taxi Vehicle</span> Collection</h1>
+            <button class="active" onclick="changeVehicle('sedan')">Sedan Car</button>
+            <button onclick="changeVehicle('gmc')">GMC</button>
+            <button onclick="changeVehicle('h1')">Vehicle H1 7 Seater</button>
+            <button onclick="changeVehicle('hiace')">Hiace</button>
+            <button onclick="changeVehicle('coaster')">Coaster 24 Seater</button>
+        </div>
+
+        <div class="d1d2">
+            <img id="vehicle-img" src="images/camey-removebg-preview.png" alt="" height="400" />
+            <div class="d1d3">
+                <h1 id="vehicle-title">Sedan Car</h1>
+                <ul id="vehicle-list">
+                    <li>Madina Airport to hotels</li>
+                    <li>Madina hotel to Airport</li>
+                    <li>Madina ziarah</li>
+                    <li>Makkah to Madina</li>
+                    <li>Makkah ziarah</li>
+                    <li>Makkah to Jeddah</li>
+                    <li>Jeddah to Makkah</li>
+                    <li>Madina to Badr ziarah</li>
+                </ul>
+                <button><a href="#">Book Now</a></button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="main">
+        <div class="main-text">
+            <h1>The Most <span>Trusted <br> Taxi</span> Service in <br> Saudi Arabia</h1>
+            <p>
+                Harmain Taxi offer's holy sight-seeing Tours including Makkah / Medina city places and Umrah services as
+                well.
+                Provide Arabic, English, Urdu, Punjabi, Hindi speaking drivers.
+            </p>
+            <button><a href="#">Book Now</a></button>
+        </div>
+        <img src="images/van-l-removebg-preview.png" alt="Taxi Image" width="700px">
+    </div>
+
+
+
+
+    <div class="gallery">
+        <h2 class="title">How It <span> Works</span></h2>
+        <div class="steps">
+            <div class="step">
+                <img src="images/works-1a.png" alt="" class="icon">
+                <h3>Book A Cab</h3>
+                <p>Book a Cab from a variety of latest <br> vehicles and ride safely towards your <br> tour.</p>
+            </div>
+            <div class="step">
+                <img src="images/works-2a.png" alt="" class="icon">
+                <h3>Give Details & Payment</h3>
+                <p>Choose through a payment method and <br> pay for your booking.</p>
+            </div>
+            <div class="step">
+                <img src="images/works-3a.png" alt="" class="icon">
+                <h3>Go to the Destination</h3>
+                <p>Go to your destination safely with our <br> experienced drivers and enjoy your <br> journey.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="about">
+        <div class="about-text">
+            <h1>Muhammad Ikram</h1>
+            <p>
+                More than 10 years of experience in tourist guidance.<br>
+                Organizing excursions, holiday, and passenger transports.<br>
+                Fully aware of driving principles, road networks, and behavioral<br>
+                skills that are enjoyed by customers.
+            </p>
+            <button><a href="#">Let's Talk</a></button>
+        </div>
+        <img src="images/driver-tyre.png" alt="Driver Tyre">
+    </div>
+
+
+
+
+    <section class="section">
+        <h1>Why <span>Choose</span> Us</h1>
+        <div class="features">
+
+            <div class="feature">
+                <img src="images/secure.png" alt="Secured Icon">
+                <h3>100% Secured</h3>
+                <p>Driver is fully aware of driving principles, network of roads, and customer-friendly behavior.</p>
+            </div>
+
+            <div class="feature">
+                <img src="images/support.png" alt="Support Icon">
+                <h3>24/7 Available</h3>
+                <p>Our service is available 24/7 via WhatsApp or you can book directly from here anytime.</p>
+            </div>
+
+            <div class="feature">
+                <img src="images/price.png" alt="Pricing Icon">
+                <h3>Less Pricing</h3>
+                <p>Compared to others, Harmain Taxi offers convenient and affordable pricing for customers.</p>
+            </div>
+
+            <div class="feature">
+                <img src="images/payment.png" alt="Payment Icon">
+                <h3>Secure Payment</h3>
+                <p>Make secure payments with Harmain Taxi that elevate customer satisfaction.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+    <section class="contain2">
+        <h1>Find <span>Hajj & Umrah</span> Taxi</h1>
+        <p>
+            Our service facility is independently owned and operated,
+            providing full-service repair and maintenance services.
+        </p>
+        <button><a href="#">Find your car</a></button>
+    </section>
+
+
+
+
+
+
+    <div class="revi-contain">
+        <h1>Clients Feedback</h1>
+        <div class="review-container">
+            <div class="left-section">
+                <h2>Driver Faisal</h2>
+                <div class="rating-date">
+                    <span class="stars">★★★★★</span>
+                    <span class="date">April 7, 2025</span>
+                </div>
+                <p>Salaam, I would just like give some feedback about <br> your driver
+                    Brother Faisal he came to take me and<br> my family on Ziyarat yesterday. <br><br>Brother Faisal was
+                    on
+                    time, he was friendly, caring <br> and understanding.<br><br>Brother Faisal made our Ziyarat journey
+                    easy as he <br> was full of knowledge and guided us
+                    throughout all <br> the Ziyarat stops sharing what each stop is and its <br> importance.
+                    This made a huge difference to our journey and this <br> knowledge was extremely
+                    appreciated.<br><br>
+                    I would like to thank Brother Faisal for his patience <br> and care he showed me and family during
+                    the
+                    <br> Ziyarat trip.<br><br>Thank you once again for the amazing service. <br><br>Jazak’Allah Khair
+                    <br><br>Sister
+                    Riffat <br><br>Riffat <br>
+                </p>
+
+                <h2>No Title</h2>
+                <div class="rating-date">
+                    <span class="stars">★★★★★</span>
+                    <span class="date">April 7, 2025</span>
+                </div>
+                <p>Dan Kennedy often uses a simple analogy to <br> illustrate a common marketing mistake:<br><br>
+                    Imagine walking into a store and being swarmed by <br> a salesperson who starts pitching everything
+                    they <br>
+                    sell—refrigerators, running shoes, blenders— <br>without once asking what you’re actually looking
+                    <br> for.
+                    It’s frustrating, ineffective… and exactly what <br> most businesses do in their marketing. <br>
+                    <br>
+                    Instead of speaking directly to prospects’ specific <br> needs or concerns, most businesses blast
+                    the
+                    same <br> generic message to everyone. And according to <br> Dan, that’s a surefire way to water
+                    down your <br>
+                    impact—and your <br><br>
+                    He points to Weight Watchers as a prime example. <br><br>
+                    They serve two distinct types of customers:<br><br>
+                    Health Buyers – motivated by medical reasons, like<br> a doctor’s orders or an upcoming
+                    surgery.<br><br>
+                    Event-Driven Buyers – focused on short-term goals,<br> like fitting into a dress for a wedding or
+                    looking<br> good for a vacation.<br><br>
+                    Health Buyers – motivated by medical reasons, like<br> a doctor’s orders or an upcoming
+                    surgery.<br><br>
+                    Event-Driven Buyers – focused on short-term goals,<br> like fitting into a dress for a wedding or
+                    looking<br> good for a vacation.<br><br>
+                    These two audiences have completely different<br> motivations. One wants to avoid a health crisis.
+                    The<br>
+                    other wants to feel confident on the beach. But for<br> years, Weight Watchers hesitated to segment
+                    their<br> leads and tailor their message accordingly—despite<br> the fact that segmentation could’ve
+                    easily
+                    doubled<br> their effectiveness.<br><br>
+                    And this issue isn’t limited to weight loss<br> companies.<br><br>
+                    At Magnetic Marketing, Dan Kennedy and his team<br> have identified seven distinct interest
+                    categories<br>
+                    among their audience—from wealth attraction to<br> direct marketing and beyond. If they tried to
+                    send<br>
+                    one message to all seven groups, they’d fail to<br> deeply connect with any of them.<br><br>
+                    Dan compares this to politics: voters often care<br> about one primary issue. Your leads are no<br>
+                    different. Some are driven by<br> fear. Others by ambition. And others by a very specific
+                    short-term<br>
+                    goal.<br><br>
+                    Consider three different prospects in the finance<br> space:<br><br>
+                    One fears running out of money in retirement.<br><br>
+                    Another wants to protect wealth for their<br> grandchildren.<br><br>
+                    A third wants to maximize investment returns.<br><br>
+                    A single message trying to appeal to all three ends<br> up resonating with none of them.<br><br>
+                    That’s why segmentation is so powerful—and<br> profitable.<br><br>
+
+                    By tailoring messages to meet prospects where<br> they are mentally and emotionally, businesses<br>
+                    instantly build trust, create relevance, and position<br> themselves as the only solution that truly
+                    gets the<br> customer.<br><br>
+                    Dan outlines a simple framework for doing this:<br><br>
+                    1.Use a Self-Select Mechanism<br><br>
+                    Ask your audience questions like:<br><br>
+                    “Are you looking to grow your wealth?”<br><br>
+                    “Do you want to protect your assets for your family?”<br><br>
+                    2.Tailor the Follow-Up<br><br>
+                    Once they identify their concern, follow up with<br> stories, testimonials, and offers that
+                    directly<br> address it.<br><br>
+                    3.Watch Response Rates Soar<br><br>
+                    A personalized message turns cold leads into warm<br> conversations—and buyers.<br><br>
+                    Dan stresses this strategy works in every industry.<br> He’s seen it boost performance in
+                    colleges,<br>
+                    financial firms, info-product businesses, and even <br>local service providers.<br><br>
+                    Take colleges, for example. A dad wants to know his <br>kid will get a job after graduation. A mom
+                    wants<br>
+                    safety and solid food options. The student just<br> wants to know they’ll make friends. Smart
+                    schools<br>
+                    speak directly to each one—and enrollment<br> improves dramatically.<br><br>
+                    If segmentation sounds like a mystery to you, Dan<br> lays it all out in plain English in The No
+                    B.S. Guide to<br> Direct Marketing. In it, he reveals:<br><br>
+                    The art of message-to-market match—how to say<br> the right thing to the right people.<br><br>
+                    How to build self-select mechanisms that get<br> prospects to reveal what they want—without a
+                    survey.<br><br>
+                    His exact process for creating segmented<br> campaigns that maximize every dollar spent.<br><br>
+                    Click Here to Claim Your FREE Copy of The No B.S.<br> Guide to Direct Marketing + $6,193 in
+                    Exclusive<br> Bonuses<br><br>
+                    https://marketersmentor.com/direct-marketing<br>-book.php?refer=harmaintaxi.com&real=yes<br><br>
+                    Dan Kennedy has watched businesses transform<br> overnight simply by getting smarter with how
+                    they<br>
+                    segment and speak to their audience.<br><br>
+                    Don’t waste another marketing dollar talking to<br> everyone. Start speaking to someone—the
+                    right<br>
+                    someone—and watch your results soar.<br><br>
+                    Dedicated to Multiplying Your Income,<br><br>
+                    Philip<br><br>
+                    P.S. Dan always reminds his clients:<br><br>
+                    Whoever can spend the most to acquire a customer<br>—wins.Segmentation helps you do just that…
+                    <br>profitably.<br><br>
+                    Unsubscribe:<br><br>
+                    https://marketersmentor.com/unsubscribe.php?<br>d=harmaintaxi.com&real=yes<br><br>
+                    Philip<br><br>
+                    <button>Load more</button>
+                </p>
+
+            </div>
+
+
+
+            <div class="right-section">
+                <h4>Your overall rating</h4><br>
+                <div class="stars-input">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div><br>
+                <label for="text">Title of your review</label> <br>
+                <input type="text" placeholder="Summarize your review or highlight an interesting detail" class="input">
+                <br>
+                <label for="text">Your review</label> <br>
+                <textarea placeholder="Tell people your review" class="textarea"></textarea><br>
+                <label for="text">Your name</label> <br>
+                <input type="text" placeholder="Tell us your name" class="input"><br>
+                <label for="text">Your email</label> <br>
+                <input type="email" placeholder="Tell us your email" class="input"><br>
+
+                <label class="checkbox-label" style="margin-left: 700px;">
+                    <input type="checkbox" class="a1"> This review is based on my own experience <br> and is my genuine
+                    opinion.
+                </label>
+
+                <button class="submit-btn">Submit Review</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <footer class="footer">
+        <img src="images/wasel-logo.png" alt="" height="40px" width="80px">
+        <img src="images/Makkah.webp" alt="" id="img1">
+        <div class="footer-top">
+            <div class="footer-col contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Madina Munawra, Saudi Arabia</p>
+                <p><i class="fas fa-envelope"></i> HarmainTaxi@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +966592613045 (Toll Free)</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-google-plus-g"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col page-info">
+                <h4>Page Info</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Our Vehicle</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col quick-links">
+                <h4>Quick Link</h4>
+                <ul>
+                    <li><a href="#">Book A Cab</a></li>
+                    <li><a href="#">Let's Talk Now</a></li>
+                    <li><a href="#">Hajj & Umrah Locations</a></li>
+                    <li><a href="#">Get A Quote</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Harmain Taxi is one of the top cab service in Saudi Arabia. Which provide quality services to their
+                customers.
+                <img src="images/card-1-2.png" alt=""><img src="images/card-2-2.png" alt=""><img
+                    src="images/card-4-2.png" alt="">
+            </p>
+        </div>
+
+        <div class="footer-copy">
+            <p>Copyright Reserved by <a href="#">Harmain Taxi</a> 2024 | Designed and Developed by <a href="#">Gemini
+                    Digital</a></p>
+            <p id="copy1">Terms of use | Privacy Policy</p>
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

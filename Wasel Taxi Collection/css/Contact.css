@@ -1,0 +1,248 @@
+.relative {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.relative img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.absolute {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(26, 26, 26, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    color: white;
+}
+
+.absolute h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.absolute h1 span {
+    color: green;
+}
+
+.absolute p {
+    font-size: 20px;
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+.absolute button {
+    background-color: green;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.absolute button a {
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 800px) {
+    .relative {
+        height: 400px;
+    }
+
+    .absolute h1 {
+        font-size: 32px;
+    }
+
+    .absolute p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .relative {
+        height: 350px;
+    }
+
+    .absolute h1 {
+        font-size: 24px;
+    }
+
+    .absolute p {
+        font-size: 14px;
+    }
+
+    .absolute button {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
+
+
+
+
+.gallery {
+    background-color: white;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.title {
+    font-size: 2.5em;
+    color: black;
+    padding-bottom: 60px;
+    text-align: center;
+    white-space: normal;
+}
+
+.title span {
+    color: green;
+}
+
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.step {
+    width: 280px;
+    white-space: normal;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.icon {
+    width: 100px;
+    height: 100px;
+}
+
+.step h3 {
+    color: #333;
+    margin-top: 20px;
+}
+
+.step p {
+    color: #666;
+    font-size: 0.95em;
+    line-height: 1.5em;
+}
+
+@media (max-width: 800px) {
+    .title {
+        font-size: 2em;
+        padding-bottom: 40px;
+    }
+
+    .steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .title {
+        font-size: 1.5em;
+    }
+
+    .icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .step {
+        width: 90%;
+    }
+}
+
+
+
+
+.main {
+    width: 100%;
+    height: auto;
+    background-color: white;
+    padding: 50px 0px;
+}
+
+#map {
+    float: right;
+    margin-right: 110px;
+    height: 570px;
+    width: 50%;
+    border: 2px solid #444;
+}
+
+
+
+.form-container {
+    margin-left: 115px;
+    background-color: white;
+    padding: 40px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+input,
+select {
+    width: 90%;
+    padding: 20px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 20px 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+@media (max-width: 800px) {
+    .main {
+      margin: 0px;
+    }
+
+    #map {
+        float: none;
+        margin: 0;
+        height: 570px;
+        width: 50%;
+    }
+
+    .form-container {
+        margin-left: 30px;
+        width: 400px;
+    }
+}

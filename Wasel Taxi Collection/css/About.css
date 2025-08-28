@@ -1,0 +1,477 @@
+.relative {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.relative img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.absolute {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(26, 26, 26, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    color: white;
+}
+
+.absolute h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.absolute h1 span {
+    color: green;
+}
+
+.absolute p {
+    font-size: 20px;
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+.absolute button {
+    background-color: green;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.absolute button a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .relative {
+        height: 400px;
+    }
+
+    .absolute h1 {
+        font-size: 32px;
+    }
+
+    .absolute p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .relative {
+        height: 350px;
+    }
+
+    .absolute h1 {
+        font-size: 24px;
+    }
+
+    .absolute p {
+        font-size: 14px;
+    }
+
+    .absolute button {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+
+.slideshow {
+    background-color: white;
+    padding: 50px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.slideshow img.main-img {
+    max-width: 100%;
+    height: auto;
+    flex: 1 1 400px;
+    padding: 20px;
+}
+
+.slideshow-content {
+    flex: 1 1 500px;
+    padding: 20px;
+}
+
+.slideshow h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: rgb(39, 38, 38);
+}
+
+.slideshow h1 span {
+    color: orangered;
+}
+
+.slideshow p {
+    font-size: 1.2rem;
+    color: gray;
+    line-height: 1.6;
+}
+
+.slideshow h3 {
+    margin-top: 30px;
+    border-left: 4px solid green;
+    padding-left: 10px;
+    color: gray;
+    font-size: 1.1rem;
+}
+
+.slideshow img#ceo-img {
+    float: right;
+    margin-top: -120px;
+}
+
+@media (max-width: 800px) {
+    .slideshow {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .slideshow h3 {
+        border-left: none;
+        border-top: 2px solid green;
+        padding-left: 0;
+        padding-top: 10px;
+    }
+
+    .slideshow img#ceo-img {
+        float: none;
+        margin: 20px auto 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+.container {
+    background-color: white;
+    width: 100%;
+    padding: 50px 15px 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.container h2 {
+    flex: 1 1 200px;
+    margin: 0;
+    padding: 20px;
+}
+
+.container h2 span {
+    color: green;
+    font-size: 45px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .container h2 {
+        flex: 1 1 100%;
+        padding: 15px 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+.main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(52, 52, 82);
+    padding: 50px 5%;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+.main-text {
+    max-width: 500px;
+    color: white;
+}
+
+.main-text h1 {
+    white-space: nowrap;
+    margin-left: 80px;
+    font-size: 50px;
+    line-height: 1.2;
+}
+
+.main-text h1 span {
+    color: green;
+}
+
+.main-text p {
+    padding-left: 80px;
+    color: rgb(212, 211, 211);
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.main-text button {
+
+    margin-left: 80px;
+    background-color: green;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.main-text button a {
+    text-decoration: none;
+    color: #ddd;
+}
+
+.main img {
+    max-width: 200%;
+    height: auto;
+    max-height: 600px;
+    object-fit: contain;
+}
+
+@media (max-width: 800px) {
+    .main {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .main-text {
+        margin-top: 20px;
+    }
+
+    .main-text h1 {
+        font-size: 32px;
+    }
+
+    .main-text button {
+        margin: 20px auto;
+    }
+}
+
+@media (max-width: 400px) {
+    .main-text h1 {
+        font-size: 26px;
+    }
+
+    .main-text p {
+        font-size: 14px;
+    }
+
+    .main-text button {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+
+.gallery {
+    background-color: white;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.title {
+    font-size: 2.5em;
+    color: black;
+    padding-bottom: 60px;
+    text-align: center;
+    white-space: normal;
+}
+
+.title span {
+    color: green;
+}
+
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.step {
+    width: 280px;
+    white-space: normal;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.icon {
+    width: 100px;
+    height: 100px;
+}
+
+.step h3 {
+    color: #333;
+    margin-top: 20px;
+}
+
+.step p {
+    color: #666;
+    font-size: 0.95em;
+    line-height: 1.5em;
+}
+
+@media (max-width: 800px) {
+    .title {
+        font-size: 2em;
+        padding-bottom: 40px;
+    }
+
+    .steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .title {
+        font-size: 1.5em;
+    }
+
+    .icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .step {
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+
+
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.fade {
+    width: 100%;
+    background-color: url('../images/Screenshot\ 2025-05-16\ 124848.png');
+    text-align: center;
+    padding: 40px 20px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slide-animate {
+    animation: slideIn 1s ease-out;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.feedback {
+    display: none;
+    margin: 20px 0;
+}
+
+.feedback.active {
+    display: block;
+}
+
+.feedback-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.client-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.fade div {
+    font-size: 0.9rem;
+}
+
+
+@media (max-width: 800px) {
+    .fade {
+        padding: 30px 15px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .feedback-content p {
+        font-size: 0.95rem;
+    }
+
+    .client-name {
+        font-size: 1rem;
+    }
+
+    .fade div {
+        font-size: 0.85rem;
+    }
+}
